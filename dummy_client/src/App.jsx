@@ -4,7 +4,7 @@ import viteLogo from '/vite.svg'
 import './App.css'
 
 function App() {
-  const [count, setcountap] = useState(0)
+  const [count, setcountapp] = useState(0)
 
   return (
     <>
